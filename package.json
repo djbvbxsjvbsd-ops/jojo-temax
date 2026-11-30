@@ -1,0 +1,21 @@
+{
+  "name": "jojo-temax",
+  "version": "1.0.0",
+  "description": "Bot de quiz JoJo's Bizarre Adventure para Discord",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  },
+  "author": "JoJo Temax",
+  "license": "MIT"
+}
